@@ -363,3 +363,81 @@ section[class*="panels_"] {
     pointer-events: none;
     z-index: 5;
 }
+
+/* -------------------------
+   16. TITLE BAR (desktop app)
+   Flat gradients, no glow
+   ------------------------- */
+
+[class*="typeWindows_"],
+[class*="titleBar_"] {
+    background: linear-gradient(90deg, #2a0f4a 0%, #14081f 45%, #0a0512 100%) !important;
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(90deg, #ff4fd8, #9b4dff 50%, #56e8ff) 1;
+}
+
+[class*="typeWindows_"] [class*="wordmark"],
+[class*="titleBar_"] [class*="wordmark"] {
+    color: #d9a8ff !important;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* Minimise / maximise / close */
+[class*="winButton_"] {
+    color: #b58ae0 !important;
+    background: transparent;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+[class*="winButton_"] svg {
+    color: inherit;
+}
+
+[class*="winButtonMinMax_"]:hover {
+    background: linear-gradient(180deg, rgba(160, 70, 240, 0.45), rgba(90, 30, 150, 0.45)) !important;
+    color: #ffffff !important;
+}
+
+[class*="winButtonClose_"]:hover {
+    background: linear-gradient(180deg, #ff4fa8, #b3125f) !important;
+    color: #ffffff !important;
+}
+
+/* -------------------------
+   17. TABS (Friends: Online / All / Pending, etc.)
+   ------------------------- */
+
+[class*="tabBar_"] [class*="item_"],
+[class*="tabBar_"] [class*="tab_"] {
+    color: #b58ae0;
+    border-radius: 6px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    transition: background 0.18s ease, color 0.18s ease;
+}
+
+[class*="tabBar_"] [class*="item_"]:hover,
+[class*="tabBar_"] [class*="tab_"]:hover {
+    color: #f3dcff;
+    background: linear-gradient(180deg, rgba(150, 60, 230, 0.3), rgba(90, 30, 150, 0.15));
+}
+
+[class*="tabBar_"] [class*="item_"][class*="selected"],
+[class*="tabBar_"] [class*="item_"][aria-selected="true"],
+[class*="tabBar_"] [class*="tab_"][aria-selected="true"] {
+    color: #ffffff;
+    background: linear-gradient(135deg, #8a2be2, #c43fd8 60%, #ff4fa8);
+}
+
+/* Top bar icons (pins, members, etc.) */
+[class*="chat_"] section[class*="title_"] [class*="icon"] {
+    color: #b58ae0;
+    transition: color 0.18s ease;
+}
+
+[class*="chat_"] section[class*="title_"] [class*="icon"]:hover {
+    color: #56e8ff;
+}
